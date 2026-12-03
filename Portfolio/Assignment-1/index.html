@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- Section: Web Dev I Lab Assignment 1 | Project: Personal Portfolio Website | Page: Home -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krishav Raj | Personal Portfolio</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Krishav Raj</h1>
+    <p>B.Tech CSE Student | Aspiring Developer</p>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="hero" aria-labelledby="hero-heading">
+      <h2 id="hero-heading">Welcome to My Portfolio</h2>
+      <p>Hello! I am Krishav Raj, a B.Tech Computer Science student interested in programming, web development, Linux and building practical projects.</p>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <img src="images/profile.svg" alt="Profile illustration representing Krishav Raj" width="180" height="180">
+      <p>I am a first-year B.Tech Computer Science student developing my foundation in programming and software development. I enjoy learning by creating projects and improving my technical skills step by step.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <ul>
+        <li>
+          <h3>Automatic Motion Sensor Dustbin</h3>
+          <p>A practical automation project designed to open a dustbin lid automatically when motion is detected.</p>
+        </li>
+        <li>
+          <h3>Student Record Processor</h3>
+          <p>A Python-based program for storing, processing and displaying student records with pass/fail results.</p>
+        </li>
+        <li>
+          <h3>Productivity Management System</h3>
+          <p>A project focused on organizing tasks and improving personal productivity through structured software features.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+      <table border="1">
+        <caption>Current technical skills and learning levels</caption>
+        <thead>
+          <tr>
+            <th scope="col">Skill / Tool</th>
+            <th scope="col">Learning Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>HTML</td><td>Beginner</td></tr>
+          <tr><td>CSS</td><td>Beginner</td></tr>
+          <tr><td>JavaScript</td><td>Beginner</td></tr>
+          <tr><td>Python</td><td>Beginner</td></tr>
+          <tr><td>Git &amp; GitHub</td><td>Beginner</td></tr>
+          <tr><td>Linux</td><td>Beginner</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="6" placeholder="Enter your message" required></textarea>
+        </p>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Krishav Raj. Personal Portfolio - Web Dev I Lab Assignment 1.</p>
+  </footer>
+</body>
+</html>
