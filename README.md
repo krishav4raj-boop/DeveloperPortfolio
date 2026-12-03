@@ -195,3 +195,16 @@ git push -u origin main
 - Expand `api_client.py` with retry logic, CSV export, and unit tests using mocked HTTP responses
 - Containerize the Python and Bash utilities with a lightweight `Dockerfile` for reproducible execution across environments
 - Add automated Markdown link checking before every release
+
+---
+
+## Web Dev I Lab Assignments
+
+The following folders contain the individual Web Development lab submissions:
+
+- [Assignment 1 — Personal Portfolio (HTML)](Portfolio/Assignment-1/)
+- [Assignment 2 — Personal Portfolio (Core CSS)](Portfolio/Assignment-2/)
+- [Assignment 3 — Responsive Personal Portfolio](Portfolio/Assignment-3/)
+- [Assignment 4 — Prompt Quizzer (JavaScript)](Portfolio/Assignment-4/)
+
+Explore Assignment 4: [Portfolio/Assignment-4/README.md](Portfolio/Assignment-4/README.md)
