@@ -15,6 +15,10 @@ This repository serves as an end-to-end semester capstone showcasing foundationa
 ```text
 DeveloperPortfolio/
 │
+├── Capstone/
+│   ├── README.md
+│   └── FINAL_SUBMISSION_CHECKLIST.md
+│
 ├── Linux/
 │   └── Q1/
 │       └── CO1/
@@ -65,6 +69,12 @@ DeveloperPortfolio/
 ├── PROJECT_STATUS.md
 └── SUBMISSION_CHECKLIST.md
 ```
+
+---
+
+## Capstone Index
+
+The dedicated [Capstone/](Capstone/README.md) folder summarizes the full submission and links to each lab module. Use its [final submission checklist](Capstone/FINAL_SUBMISSION_CHECKLIST.md) before submitting.
 
 ---
 
