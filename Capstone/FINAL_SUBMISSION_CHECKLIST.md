@@ -1,28 +1,32 @@
-# Capstone Finalization Checklist
+# Capstone Final Submission Checklist
 
-This checklist is based only on the visible capstone brief and the repository's existing evidence checklist. Check the expanded portal Instructions section for any additional rubric details.
+## Q1 — Linux / CO1
+- [ ] Replace every capture prompt in Linux/system_profile.md with real workstation output.
+- [ ] Run Linux/capture_commands.sh and commit Linux/commands_output.txt.
+- [ ] Confirm 75 decimal = 1001011 binary and 110101 binary = 53 decimal.
 
-## Repository
-- [ ] Repository is public and named exactly `DeveloperPortfolio`.
-- [ ] Root README describes the project and links to all four modules.
-- [ ] The `Capstone/` index is present.
+## Q2 — ShellScripts / CO2
+- [ ] Confirm scripts have executable mode (100755).
+- [ ] Run ShellScripts/sysinfo.sh and save ShellScripts/sysinfo_output.txt.
+- [ ] Test backup.sh with missing, invalid and valid directory arguments.
+- [ ] Save a genuine success screenshot as Screenshots/backup_demo.png.
 
-## Four lab components
-- [ ] Q1 / CO1 Linux documentation and genuine system output are complete.
-- [ ] Q2 / CO2 Bash scripts have been run and success/error cases verified.
-- [ ] Q3 / CO3 Python API client has been run and the JSON response validated.
-- [ ] Q4 / CO4 resume and learning roadmap are accurate and personalized.
-- [ ] LinkedIn profile is updated with genuine information and the project link.
+## Q3 — GitHub / API / CO3
+- [ ] Confirm DeveloperPortfolio is public and named exactly.
+- [ ] Confirm .gitignore includes __pycache__/, *.pyc, .env and .DS_Store.
+- [ ] Verify at least eight Conventional Commits using git log --oneline.
+- [ ] Run API/fetch_api.sh to generate github_profile.json and sample_posts.json.
+- [ ] Review API/api_summary.md and verify jq output.
 
-## Supporting evidence
-- [ ] Real terminal screenshots are saved in `Screenshots/Linux/`.
-- [ ] Real Bash execution screenshots are saved in `Screenshots/ShellScripts/`.
-- [ ] API execution and JSON screenshots are saved in `Screenshots/API/`.
-- [ ] Resume, roadmap, and LinkedIn screenshots are saved in `Screenshots/Portfolio/`.
-- [ ] Public GitHub repository and rendered README screenshots are saved in `Screenshots/GitHub/`.
+## Q4 — Portfolio / CO4
+- [ ] Review Portfolio/resume.pdf and Portfolio/learning_roadmap.md.
+- [ ] Update LinkedIn headline, education and DeveloperPortfolio project.
+- [ ] Confirm GitHub profile README, bio, professional photo and pinned repository.
+- [ ] Capture genuine GitHub and LinkedIn screenshots.
+- [ ] Enable GitHub Pages from main / (root), wait and verify the live URL.
 
-## Final review
-- [ ] No personal placeholders remain.
-- [ ] No fabricated outputs, screenshots, credentials, or achievements are included.
-- [ ] All repository links open correctly.
-- [ ] The full portal Instructions section has been checked.
+## Final
+- [ ] Add genuine screenshots under Screenshots/ and reference them in README.
+- [ ] Keep terminal and browser tabs open for live evaluation.
+- [ ] Upload Portfolio/Capstone_Submission.pdf to Zosima.
+- [ ] Submit https://github.com/krishav4raj-boop/DeveloperPortfolio.
