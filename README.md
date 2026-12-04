@@ -41,7 +41,8 @@ See [Linux/system_profile.md](Linux/system_profile.md) for the hardware profile 
 
 - [Portfolio/learning_roadmap.md](Portfolio/learning_roadmap.md)
 - [Portfolio/resume.md](Portfolio/resume.md)
-- [Portfolio/resume.pdf](Portfolio/resume.pdf)
+- [One-page resume PDF](Portfolio/resume.pdf)
+- [Combined capstone submission PDF](Portfolio/Capstone_Submission.pdf)
 - GitHub Pages site: [index.html](index.html)
 
 ## Screenshots
