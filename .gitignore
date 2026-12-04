@@ -1,17 +1,17 @@
-# Byte-compiled / Python caches
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-*.egg-info/
 .venv/
 venv/
 .pytest_cache/
 
-# Temporary backup outputs generated while testing backup.sh
-ShellScripts/Q2/CO2/backups/
-backups/
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
 
-# OS & editor files
+# Operating systems and editors
 .DS_Store
 Thumbs.db
 Desktop.ini
@@ -19,4 +19,8 @@ Desktop.ini
 .idea/
 *.swp
 *.swo
+
+# Generated local backups and logs
+DeveloperPortfolio_Backups/
+backups/
 *.log
